@@ -1,4 +1,4 @@
-# 2024 CTSM PPE meeting notes
+# 2024 CTSM PPE Meeting Notes
 
 ## October 3, 2024 
 
