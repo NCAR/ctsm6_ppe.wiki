@@ -1,5 +1,15 @@
 # 2024 CTSM PPE Meeting Notes
 
+## October 31, 2024 
+
+Agenda: CLM6-PPE status update 
+- Evaluating spin-up protocol (5min)
+- Retraining the sparsegrid (25min)
+- Parameter selection & range revisions (20min)
+
+NOTES:
+
+
 ## October 3, 2024 
 
 Agenda:
