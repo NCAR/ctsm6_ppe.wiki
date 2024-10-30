@@ -5,7 +5,8 @@
 Agenda: CLM6-PPE status update 
 - Evaluating spin-up protocol (5min)
 - Retraining the sparsegrid (25min)
-- Parameter selection & range revisions (20min)
+- Parameter selection & range revisions (15min)
+- CLM6 Latin Hypercube PPE experimental design (5min)
 
 NOTES:
 
