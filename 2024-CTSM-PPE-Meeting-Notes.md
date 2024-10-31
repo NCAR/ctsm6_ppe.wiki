@@ -3,10 +3,12 @@
 ## October 31, 2024 
 
 Agenda: CLM6-PPE status update 
+- CLM6 PPE status update (5min)
 - Evaluating spin-up protocol (5min)
 - Retraining the sparsegrid (25min)
 - Parameter selection & range revisions (15min)
-- CLM6 Latin Hypercube PPE experimental design (5min)
+
+[Working parameter list](https://docs.google.com/spreadsheets/d/1R0AybNR0YAmMDjRqp9oyUffDhKeAWv1QF4yWTHqiXXM/edit?usp=sharing)
 
 NOTES:
 
