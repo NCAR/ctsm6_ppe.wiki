@@ -13,6 +13,44 @@ Agenda: CLM6-PPE status update
 [Variables saved](https://github.com/NCAR/ctsm6_ppe/discussions/3)
 
 NOTES:
+- Status update
+  - Check out [github discussions](https://github.com/NCAR/ctsm6_ppe/discussions) for asynchronous discussion of parameters and variables for the next PPE
+  - Working towards CLM6 LHC ~November timeline
+- Spin-up protocol
+  - What is a good number / standard criteria for pSASU spinup? 0.01-0.02 PgC/yr, less than 3-5% gridcells changing 1g/m^2/yr (CLM5 paper, Keith's script)
+  - Plan: double spin-up (40 yrs AD, 160 yrs SASU) and see what that gets us
+  - TOTECOSYSC not as spun-up according to <1gC/m^2/yr metric
+  - Bug: transitions are jumping around, not initializing - will make an issue and work on solving this
+- Sparse grid
+  - New code base, new forcing dataset: old clustering is still working surprisingly well
+  - Do we need to recluster, and should we use the same algorithm?
+  - One reason to recluster would be PFT/biome representativeness
+  - Current cluster based on h0 (gridcell) data but like to analyze based on h1 (pft) data
+  - We can also do something post-hoc to account for reclassifying based on distance metrics, but can't change the centroids already chosen (i.e., the sparse grid gridcells)
+  - Patch clustering complications: better way to choose patches? use pft number as a label for clustering alg? is 2deg the right starting point? is there a way to account for both h0 and h1 data needs?
+  - Benefit of h1 clustering is obtaining PFT levers for calibration, but our obs targets are at gridcell level (case for h0)
+  - What about competition and how that maps onto model gridcells?
+  - Using proportion deciduous or proportion woody in cluster algorithm? We have not changed the feature set.
+- Selecting parameters
+  - 72 parameters in "mini-OAAT", now have 58
+  - This OAAT was run in transient mode (vs. CLM5 OAAT in equilibrium)
+  - Distribution of parameters among model physics is uneven, but that is expected/ok
+  - Radiation
+    - parameters aren't independent
+    - idea: sample from species within PFT? reduces from 8 to 1 free parameter, but may be hard to emulate
+    - we want radiation parameters to have levers on albedo
+    - is tuning all the radiation parameters interesting/useful? better to do in SP mode?
+    - idea: use stem parameters only, assume leaf parameters are fixed (assume it's been calibrated)
+    - what's the tuning goal? that will help inform the parameter selection/experimental design
+    - what are the observational targets here? soil color?
+  - Decomposition
+    - wide ranges for these parameters [0.2, 0.8], found in OAAT that the model did ok
+    - nitrogen mineralization rates (``nmin``) is another variable to check, or integrated FUN costs (``npp_n_uptake``)
+  - TPU
+    - ``tpu25ratio`` is top parameter lever on NPP - are we comfortable with this?
+    - model sensitivity to TPU, and the question about whether it should be in the model
+    - change the range and test? effectively turn it off?
+    - interactions between LUNA perturbations and when TPU becomes limiting
 
 
 ## October 3, 2024 
