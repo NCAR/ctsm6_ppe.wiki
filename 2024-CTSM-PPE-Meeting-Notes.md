@@ -1,5 +1,11 @@
 # 2024 CTSM PPE Meeting Notes
 
+## December 19, 2024
+
+Agenda: Results from the new CLM6 PPE and an update on the history matching process.
+
+Notes:
+
 ## October 31, 2024 
 
 Agenda: CLM6-PPE status update 
