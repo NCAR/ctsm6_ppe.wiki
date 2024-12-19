@@ -5,6 +5,42 @@
 Agenda: Results from the new CLM6 PPE and an update on the history matching process.
 
 Notes:
+- Adrianna: questions from FATES AGU PPE poster
+  - training/testing emulators on separate forcing datasets (model verification vs. validation): is this a fair test? Charlie: If we select a parameter set that works across forcing datasets is it climate-invariant and thus introducing a new bias? Don't want to calibrate the model to an overly specific climate, also want to think about eventual coupling to an atmosphere.
+  - getting good parameter sets from PPE instead of inflated ensemble: just lucky? structural error complicates this. sometimes emulator error is low 
+- Linnia: offline tuning in coupled model results
+  - goal: bring down high LAI bias in Amazon
+  - tuned land parameter set in F-case looks reasonable, but in B-case looks bad
+  - what happened? bringing down LAI via WUE and increasing ET, introducing behavior where Amazon is dying off
+  - B case compared to CRU has drying effect in Amazon
+  - If LAI had been tuned differently e.g., thru carbon/nitrogen, would we see this? Testing it now.
+  - idea: run an F-case with B-case SSTs? (Charlie)
+  - Abby: dry Amazon bias is also not new? and is problem across models; Will: yes, but CESM bias has gotten worse
+  - Rosie: using an SP case here with reasonable Amazon fluxes? this bias is really problematic for terrestrial carbon cycle and how do we determine prioritization for addressing biases.
+  - Ben: we're not in control of all the levers but can we do some selected offline tests? role of land surface in modulating rainfall
+  - Abby: Claire's runs have slab ocean so somewhat in between F and B cases
+  - Rosie: what's worse? high LAI bias offline, or dead Amazon online? How do we tune the climate model when the background state is changing? Want parameterized forest in the same climate sensitivity space as the real world. Ensemble of simulations with rainfall perturbations to CRU? 
+  - Linnia: Gradient in sensitivity via metrics?
+  - Ben: sample intermediate steps between F and B cases, is the response linear?
+- Observational uncertainty
+  - how do we account for defining this? can we use an arbitrary percentage as with the parameter ranges? (JULES does this) but maybe not both directions
+  - Ben: need to inflate uncertainty because it becomes a proxy for structural error
+  - GPP and ET tradeoffs pushing the model in different directions
+  - Abby: Most ET datasets are dependent on each other (Penman-Monteith)
+  - Daniel: imposing ecological rules on parameter spaces
+  - think about the parameters we're perturbing here
+- History matching
+  - 56 parameters, large spread
+  - wave 1 looking at mean state of LAI, GPP, ET, biomass
+  - are these the right variables? also constrained by obs
+  - MODIS-derived biomes that match up with PFT distributions
+  - 90% train, 10% validation: could we play around with the years sampled for time mean metrics? or the regions?
+  - wave 2 can use additional metrics and/or variables (e.g., albedo)
+  - also intermediate test with CESM so our tuning doesn't hit the model too hard
+- CTSM6 LHC ensemble results
+  - spread is smaller than CLM5 LHC
+  - ensemble members are less of a carbon source in CTSM6 vs. CLM5
+  - question about spinup and when to start
 
 ## October 31, 2024 
 
