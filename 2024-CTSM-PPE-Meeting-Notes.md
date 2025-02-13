@@ -1,5 +1,15 @@
 # 2024 CTSM PPE Meeting Notes
 
+## February 13, 2025
+
+Agenda: Update on the history matching process for calibrating CLM6.
+
+Announcements:
+- Land Model and Biogeochemistry Working Group winter meeting is happening February 24-26, [agenda](https://www.cesm.ucar.edu/events/427/agenda) is online
+- Calibrated Land Model Intercomparison Project (CalLMIP) is happening March-April 2025
+
+Notes:
+
 ## December 19, 2024
 
 Agenda: Results from the new CLM6 PPE and an update on the history matching process.
