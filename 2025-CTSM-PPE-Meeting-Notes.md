@@ -27,7 +27,7 @@ Notes:
 - How do we assess the choice of metric for best constraining the model? (Andy N.)
 - Check ET to see impact on another (not calibrated) variable - close to default strategy keeps spread smaller 
 - Selecting from the 1000 calibrated sets (stay close to default method) using emergent behavior metrics (e.g., WUE) then clustering in metric space the selecting from each cluster to run 20 sparse grid tests
-  - Savannas still biased low, southern Amazon still biased high in LAI
+  - Savannas still biased low, southern Amazon still biased high in LAI (Peter and Will comments here about phenology and PFT tradeoffs)
   - Created low bias in eastern Europe LAI
   - Results are consistent across 20 tests
   - Might need to reassess metrics (e.g. spatial biome mean) vs. worrying about optimization strategy
