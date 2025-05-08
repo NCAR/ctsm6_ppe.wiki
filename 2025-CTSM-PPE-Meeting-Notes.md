@@ -8,6 +8,40 @@ Announcements:
 - Calibrated Land Model Intercomparison Project (CalLMIP) [website](https://aimesproject.org/cal-lmip/) updated with workshop recordings and draft MIP protocol.
 
 Notes:
+- Follow-up to [update](https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2025-Science#ppe-updates--discussion-40-minutes) from CLM meeting 2 weeks ago
+- Calibration focus on GPP, LAI, Veg Carbon
+  - Did not include ET/LHF due to observational uncertainty (wider than PPE spread)
+- Loss function: minimizing square z-score across 3 variables and 13 biomes
+- Two calibration philosophies
+  1) Stay close to default: assuming defaults are "good" and also what the coupled model expects
+  2) Best possible optimization: trusting parameter ranges
+- Could combine the two philosophies based on individual parameters
+- Here we are focused on PFT-varying parameters only (195 parameter space), with some preconditioning on 2 universal photosynthesis parameters
+  - But we can/will return to universal parameters with e.g. tuning water cycle variables
+  - Note relevance for [default parameter values in upcoming CESM tag](https://github.com/ESCOMP/CTSM/issues/3117)
+- Using the power of differentiable emulation in TensorFlow
+  - Can also use this for site-level calibration (instead of history matching)
+- Visualizing parameter posteriors shows the difference in the two calibration approaches
+  - In general not constraining C4 grass
+  - Lots of equifinality for the given constraints
+- How do we assess the choice of metric for best constraining the model? (Andy N.)
+- Check ET to see impact on another (not calibrated) variable - close to default strategy keeps spread smaller 
+- Selecting from the 1000 calibrated sets (stay close to default method) using emergent behavior metrics (e.g., WUE) then clustering in metric space the selecting from each cluster to run 20 sparse grid tests
+  - Savannas still biased low, southern Amazon still biased high in LAI
+  - Created low bias in eastern Europe LAI
+  - Results are consistent across 20 tests
+  - Might need to reassess metrics (e.g. spatial biome mean) vs. worrying about optimization strategy
+  - Try a correlation or MAE-based metric? (Andy N.)
+  - Structural and PFT limitations: increasing number of PFTs could help, and/or trying neo-Tropical vs. paleo-Tropical (Adrianna)
+  - Emulators are performing well on these tests
+  - Sparse grid is also a significant source of error (as much as biome mean averaging), using GIMMS remapping to check this
+  - Next step: run globally gridded I cases for some subset to really check sparse grid assumptions
+- Plan: use stay close to default strategy, evaluate sparse grid, maybe reconsider biome mean metric assumption
+  - Is tweaking a good strategy? For reproducibility
+  - Emulate per biome AND per longitudinal/latitudinal set?
+  - From the coupled model perspective: ok if C4 grasses are less productive in our solution
+  - Good idea to run a B case sooner rather than later with one of these
+  - Play around with weights in the loss function? Spatially varying parameters would be helpful, coming later (e.g., Sean's work)
 
 
 ## February 13, 2025
