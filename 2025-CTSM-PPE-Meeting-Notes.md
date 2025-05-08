@@ -25,23 +25,23 @@ Notes:
   - In general not constraining C4 grass
   - Lots of equifinality for the given constraints
 - How do we assess the choice of metric for best constraining the model? (Andy N.)
-- Check ET to see impact on another (not calibrated) variable - close to default strategy keeps spread smaller 
-- Selecting from the 1000 calibrated sets (stay close to default method) using emergent behavior metrics (e.g., WUE) then clustering in metric space the selecting from each cluster to run 20 sparse grid tests
+- Check ET to see impact on another (not calibrated) variable - close to default strategy keeps ET spread smaller 
+- Selecting from the 1000 calibrated sets (stay close to default method) using emergent behavior metrics (e.g., WUE), then clustering in metric space, then selecting from each cluster to run 20 sparse grid tests
   - Savannas still biased low, southern Amazon still biased high in LAI (Peter and Will comments here about phenology and PFT tradeoffs)
   - Created low bias in eastern Europe LAI
   - Results are consistent across 20 tests
   - Might need to reassess metrics (e.g. spatial biome mean) vs. worrying about optimization strategy
   - Try a correlation or MAE-based metric? (Andy N.)
-  - Structural and PFT limitations: increasing number of PFTs could help, and/or trying neo-Tropical vs. paleo-Tropical (Adrianna)
+  - Structural and PFT limitations: increasing number of PFTs could help, and/or trying neo-Tropical vs. paleo-Tropical (Adrianna), probably need another tropical PFT (Dave)
   - Emulators are performing well on these tests
   - Sparse grid is also a significant source of error (as much as biome mean averaging), using GIMMS remapping to check this
   - Next step: run globally gridded I cases for some subset to really check sparse grid assumptions
-- Plan: use stay close to default strategy, evaluate sparse grid, maybe reconsider biome mean metric assumption
-  - Is tweaking a good strategy? For reproducibility
-  - Emulate per biome AND per longitudinal/latitudinal set?
-  - From the coupled model perspective: ok if C4 grasses are less productive in our solution
-  - Good idea to run a B case sooner rather than later with one of these
-  - Play around with weights in the loss function? Spatially varying parameters would be helpful, coming later (e.g., Sean's work)
+- Plan: use "stay close to default" strategy, evaluate sparse grid, maybe reconsider biome mean metric assumption - but how to do that?
+  - Is tweaking a good strategy? For reproducibility, etc.
+  - Emulate per biome AND per longitudinal/latitudinal set? Already combining PFTs across biomes
+  - Dave: From the coupled model perspective: ok if C4 grasses are less productive in our solution
+  - Dave: Good idea to run a B case sooner rather than later with one of these, test early and often
+  - Andy N.: Play around with weights in the loss function? Spatially varying parameters would be helpful, coming later (e.g., Sean's work)
 
 
 ## February 13, 2025
