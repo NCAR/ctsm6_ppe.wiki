@@ -11,7 +11,7 @@ Notes:
 - Follow-up to [update](https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2025-Science#ppe-updates--discussion-40-minutes) from CLM meeting 2 weeks ago
 - Calibration focus on GPP, LAI, Veg Carbon
   - Did not include ET/LHF due to observational uncertainty (wider than PPE spread)
-- Loss function: minimizing square z-score across 3 variables and 13 biomes
+- Loss function: minimizing squared z-score across 3 variables and 13 biomes
 - Two calibration philosophies
   1) Stay close to default: assuming defaults are "good" and also what the coupled model expects
   2) Best possible optimization: trusting parameter ranges
