@@ -1,5 +1,15 @@
 # 2025 CTSM PPE Meeting Notes
 
+## May 8, 2025
+
+Agenda: Update on CLM6 calibration efforts.
+
+Announcements:
+- Calibrated Land Model Intercomparison Project (CalLMIP) [website](https://aimesproject.org/cal-lmip/) updated with workshop recordings and draft MIP protocol.
+
+Notes:
+
+
 ## February 13, 2025
 
 Agenda: Update on the history matching process for calibrating CLM6. Slides are [here](https://docs.google.com/presentation/d/1pwujFjf_oMzqU4qtIyBAcmUsQd1S_sHt3Ppf0uTuiLU/edit?usp=sharing)
