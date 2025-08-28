@@ -1,5 +1,17 @@
 # 2025 CTSM PPE Meeting Notes
 
+## September 4, 2025
+
+Agenda: Adrianna Foster (NCAR) presents on FATES calibration efforts
+
+Announcements:
+- [Kennedy et al. 2025](https://doi.org/10.1029/2024MS004715) is published! CLM5 one-at-a-time ensemble paper
+- LEAP-funded summer students Isa, Sarah, and Sudhanshu presented their CLM PPE work at the NCAR summer poster session, stay tuned for AGU presentations
+- Open call for PPE meeting presentations
+
+Notes:
+
+
 ## May 8, 2025
 
 Agenda: Update on CLM6 calibration efforts.
