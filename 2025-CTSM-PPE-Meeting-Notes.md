@@ -7,6 +7,7 @@ Agenda: Adrianna Foster (NCAR) presents on FATES calibration efforts
 Announcements:
 - [Kennedy et al. 2025](https://doi.org/10.1029/2024MS004715) is published! CLM5 one-at-a-time ensemble paper
 - LEAP-funded summer students Isa, Sarah, and Sudhanshu presented their CLM PPE work at the NCAR summer poster session, stay tuned for AGU presentations
+- Recent GitHub discussions on [Python tools for working with CLM parameters](https://github.com/ESCOMP/CTSM/issues/3399) and [parameter file metadata](https://github.com/ESCOMP/CTSM/issues/3449)
 - Open call for PPE meeting presentations
 
 Notes:
