@@ -24,7 +24,7 @@ Notes:
 - Rooting fraction and stomatal conductance parameters differences for some PFTs across FATES/CLM; doesn't change that much
 - where BTRAN is applied also differs
 - stomatal slope parameter has a large effect in coupled land-atm vs. uncoupled
-- shiny.app is a great tool for exploration!
+- [shiny.app](https://gpxqz5-adrianna-foster.shinyapps.io/shiny_app/) is a great tool for exploration!
 
 ## May 8, 2025
 
