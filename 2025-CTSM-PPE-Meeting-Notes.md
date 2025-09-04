@@ -11,7 +11,20 @@ Announcements:
 - Open call for PPE meeting presentations
 
 Notes:
-
+- talk is the roadmap for a FATES OAAT paper
+- parameters can be directly and indirectly estimated, but some are unobservable
+- two PPEs with SP version of FATES and CLM, but important structural differences remain
+- GSWP3 2000-2014, sparse grid, 40yr spin-up, 20yr analysis
+- 204 CLM parameters, 143 FATES parameters (min/max perturbations for each)
+- Need fewer FATES parameters to explain spread in GPP (relative to CLM)
+- Vcmax is a big lever in both models, but spread out over more LUNA params in CLM
+- for common parameters, see some larger GPP impacts in CLM potentially due to cascading impacts on soil hydrology
+- state-dependence of comparing these two PPEs (e.g., different GPP regimes)
+- FATES has higher WUE and BTRAN than CLM
+- Rooting fraction and stomatal conductance parameters differences for some PFTs across FATES/CLM; doesn't change that much
+- where BTRAN is applied also differs
+- stomatal slope parameter has a large effect in coupled land-atm vs. uncoupled
+- shiny.app is a great tool for exploration!
 
 ## May 8, 2025
 
