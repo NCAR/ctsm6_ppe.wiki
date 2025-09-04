@@ -2,7 +2,7 @@
 
 ## September 4, 2025
 
-Agenda: Adrianna Foster (NCAR) presents on FATES calibration efforts
+Agenda: Adrianna Foster (NCAR) presents on FATES calibration efforts. Slides are [here](https://docs.google.com/presentation/d/1JxhLeIoYV3o4wj76bwA446mMHwOtX7aELUWANPFJOLo/edit?usp=sharing)
 
 Announcements:
 - [Kennedy et al. 2025](https://doi.org/10.1029/2024MS004715) is published! CLM5 one-at-a-time ensemble paper
