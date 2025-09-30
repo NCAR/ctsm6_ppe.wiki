@@ -2,15 +2,12 @@
 
 ## October 2, 2025
 
-Agenda:
+No meeting this month, see you in November!
 
 Announcements:
 - [New tools](https://escomp.github.io/CTSM/users_guide/using-clm-tools/paramfile-tools.html) from Sam Rabin for working with CLM parameter files: `query_paramfile` and `set_paramfile`
 - On the atmosphere side, [preprint](https://doi.org/10.5194/egusphere-2025-4341) in ACP advocating for PPEs and open to comments
 - Survey on [Data Needs for Land and Earth System Modelling](https://docs.google.com/forms/d/e/1FAIpQLSdI-69s8ovobrVDw8u_n7qFM2Vy8g30YibkItQteNngbzL37w/viewform?fbzx=3382370285104949787)
--
-
-Notes:
 
 
 ## September 4, 2025
