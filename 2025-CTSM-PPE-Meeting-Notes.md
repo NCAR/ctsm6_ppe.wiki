@@ -2,7 +2,7 @@
 
 ## November 6, 2025
 
-Agenda: Mozhgan Farahani (NCAR) presents
+Agenda: Mozhgan Farahani (NCAR) presents on "Advancing Continental-Scale Hydrological Modeling: Implementation and Insights from the CONUS-SUMMA Framework"
 
 Announcements:
 - [CalLMIP](https://aimesproject.org/cal-lmip/) updates coming soon
