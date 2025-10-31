@@ -1,5 +1,17 @@
 # 2025 CTSM PPE Meeting Notes
 
+## November 6, 2025
+
+Agenda: Mozhgan Farahani (NCAR) presents
+
+Announcements:
+- [CalLMIP](https://aimesproject.org/cal-lmip/) updates coming soon
+- Nina Raoult led a review paper: ["Parameter Estimation in Land Surface Models: Challenges and Opportunities With Data Assimilation and Machine Learning"](https://doi.org/10.1029/2024MS004733), just published in JAMES
+- Adrianna Foster submitted FATES/CLM PPE work she presented on in September
+
+Notes:
+
+
 ## October 2, 2025
 
 No meeting this month, see you in November!
@@ -8,7 +20,6 @@ Announcements:
 - [New tools](https://escomp.github.io/CTSM/users_guide/using-clm-tools/paramfile-tools.html) from Sam Rabin for working with CLM parameter files: `query_paramfile` and `set_paramfile`
 - On the atmosphere side, [preprint](https://doi.org/10.5194/egusphere-2025-4341) in ACP advocating for PPEs and open to comments
 - Survey on [Data Needs for Land and Earth System Modelling](https://docs.google.com/forms/d/e/1FAIpQLSdI-69s8ovobrVDw8u_n7qFM2Vy8g30YibkItQteNngbzL37w/viewform?fbzx=3382370285104949787)
-
 
 ## September 4, 2025
 
