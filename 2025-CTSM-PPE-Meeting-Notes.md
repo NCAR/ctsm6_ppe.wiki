@@ -5,7 +5,10 @@
 Agenda: Mozhgan Farahani (NCAR) presents on "Advancing Continental-Scale Hydrological Modeling: Implementation and Insights from the CONUS-SUMMA Framework"
 
 Announcements:
-- [CalLMIP](https://aimesproject.org/cal-lmip/) updates coming soon
+- [CalLMIP](https://aimesproject.org/cal-lmip/) update from the Land Data Assimilation Workshop last week: https://www.youtube.com/watch?v=8rzbwKOvUG8
+  - Calibrated Land Model Intercomparison
+  - Hoping to launch first phase in mid-November: test calibration on one site
+  - Community webinar coming soon
 - Nina Raoult led a review paper: ["Parameter Estimation in Land Surface Models: Challenges and Opportunities With Data Assimilation and Machine Learning"](https://doi.org/10.1029/2024MS004733), just published in JAMES
 - Adrianna Foster submitted FATES/CLM PPE work she presented on in September
 
