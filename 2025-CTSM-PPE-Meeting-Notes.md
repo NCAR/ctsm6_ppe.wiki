@@ -28,6 +28,7 @@ Notes:
 - Cross validation work - importance of leaving sites out of sample. Even seeing a location once during training makes a big difference. Spatial out of sample is harder than temporal. Training basins are 1% of whole domain of interest!
 - Size of the trained model (LSTM, tree methods) is quite large, on the order of 1GB, because it is saving more information than an NN would
 - Don't have to normalize the inputs for random forest, advantage to not using NNs
+- Should think about how this work/workflow merges with CLM carbon/water calibration
 
 ## October 2, 2025
 
