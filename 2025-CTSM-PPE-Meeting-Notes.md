@@ -13,7 +13,21 @@ Announcements:
 - Adrianna Foster submitted FATES/CLM PPE work she presented on in September
 
 Notes:
-
+- Lots of packages available for parameter optimization
+- Challenge to scale from single basin to large domain
+- Iterative workflow for large-sample emulator
+- Using CAMELS dataset across CONUS and SUMMA model
+- 15 calibrated parameters with in some cases different ranges for each basin
+- All running on Derecho
+- Comparing performance with individual site emulators (SSE) vs. one emulator (LSE) for whole domain
+- Single emulator trained across sites (LSE) tends to generalize better
+- Still solving for site-specific parameter values with LSE
+- Geo attributes (27 static geophysical properties) are input to the emulator, very important to the performance
+- Improvement in streamflow seasonal cycle across 6 iterations, performance varies across site
+- Improving observations is also ongoing work
+- Cross validation work - importance of leaving sites out of sample. Even seeing a location once during training makes a big difference. Spatial out of sample is harder than temporal. Training basins are 1% of whole domain of interest!
+- Size of the trained model (LSTM, tree methods) is quite large, on the order of 1GB, because it is saving more information than an NN would
+- Don't have to normalize the inputs for random forest, advantage to not using NNs
 
 ## October 2, 2025
 
