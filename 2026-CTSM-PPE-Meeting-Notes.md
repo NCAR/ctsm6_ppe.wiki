@@ -10,6 +10,6 @@ Announcements:
 - [CalLMIP](https://callmip-org.github.io/) phase 1a test experiment is ongoing
   - Calibration for one site
   - Protocol paper is in prep
-- Foster et al. FATES/CLM PPE paper is [published in JAMES](https://doi.org/10.1029/2025MS005590)
+- Foster et al. FATES/CLM PPE paper is [published in JAMES](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025MS005590)
 
 Notes:
