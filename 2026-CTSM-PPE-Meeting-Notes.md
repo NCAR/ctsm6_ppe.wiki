@@ -2,7 +2,7 @@
 
 ## March 5, 2026
 
-Agenda: Evan Margiotta (UCSB) presents
+Agenda: Evan Margiotta (UCSB) presents on "Towards a mechanistic understanding of hydraulic parameter uncertainty"
 
 Announcements:
 - PPE work well represented at the LMWG last week
@@ -10,6 +10,6 @@ Announcements:
 - [CalLMIP](https://callmip-org.github.io/) phase 1a test experiment is ongoing
   - Calibration for one site
   - Protocol paper is in prep
-- Adrianna Foster FATES/CLM PPE paper is accepted in JAMES
+- Foster et al. FATES/CLM PPE paper is [published in JAMES](https://doi.org/10.1029/2025MS005590)
 
 Notes:
