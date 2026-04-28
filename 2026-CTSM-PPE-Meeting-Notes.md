@@ -1,5 +1,12 @@
 # 2026 CTSM PPE Meeting Notes
 
+## May 7, 2026
+
+Agenda: Brian Medeiros (NCAR) presents
+
+Announcements:
+
+
 ## March 5, 2026
 [virtual only, 15 people on the call]
 
