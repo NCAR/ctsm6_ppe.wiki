@@ -2,9 +2,12 @@
 
 ## May 7, 2026
 
-Agenda: Brian Medeiros (NCAR) presents
+Agenda: Brian Medeiros (NCAR) presents on "Initialized PPEs with CAM: workflow and preliminary results"
 
 Announcements:
+- New papers!
+  - [Margiotta et al. 2026](https://doi.org/10.1111/gcb.70785): Functional Diversity in Land Surface Modeling: Where and When Does It Matter for the Terrestrial Carbon Cycle?
+  - [Kavoo et al. 2026](https://doi.org/10.1029/2025JD043780): Reducing Uncertainties in Coupled Carbon‐Water Cycle Predictions — A Parameter Perturbation Ensemble Experiment at Three NEON Tower Sites in the Southeastern United States
 
 
 ## March 5, 2026
