@@ -9,6 +9,29 @@ Announcements:
   - [Margiotta et al. 2026](https://doi.org/10.1111/gcb.70785): Functional Diversity in Land Surface Modeling: Where and When Does It Matter for the Terrestrial Carbon Cycle?
   - [Kavoo et al. 2026](https://doi.org/10.1029/2025JD043780): Reducing Uncertainties in Coupled Carbon‐Water Cycle Predictions — A Parameter Perturbation Ensemble Experiment at Three NEON Tower Sites in the Southeastern United States
 
+Notes:
+- CAM has >50 physics namelist parameters, more dynamical parameters
+- Starting from CAM6 PPE (Eidhammer et al. 2024) to select parameters, using same ranges
+- Using initialized forecasts from CESM2 S2S simulations
+- Refactored CAM6 PPE code to use single CSV file with parameter info
+- Notebook to generate parameter values via LHS, apply some constraints
+  - maps closely to Adrianna's tool for parameter perturbations
+  - difference here (from land PPEs) is that netCDF parameter files are not needed
+- Staging initial conditions, filenames need to match
+- Using [`--ninst`](https://esmci.github.io/cime/versions/cesm2.2/html/users_guide/multi-instance.html) option on `create_newcase`, each ensemble member uses the same executable
+  - each initial condition has a case, inside a case has parameter perturbations e.g., 100 members
+  - looks like 1 job with 1 wallclock time
+  - job array as an alternative setup?
+  - clones is an alternative, then you have separate case directories
+  - running in parallel?
+  - could also have all ICs use the same executable
+- CAM6 physics changes since model version used for S2S forecasts, but likely minimal over 10 day forecasts
+- 22 initial conditions x 100 parameter sets
+- ICs are dominating total variance
+- LHS setup is limiting due to sparse sampling
+- CLUBB parameter showing importance for Z500 skill
+- Emulator based optimization is pushing to the bounds of the parameters
+- Is Z500 the right variable? Is RMSE the right metric? Should the parameter space be reduced and more densely sampled to better train the emulators? Region-specific or single column model to inform priors?
 
 ## March 5, 2026
 [virtual only, 15 people on the call]
