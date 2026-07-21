@@ -1,5 +1,18 @@
 # 2026 CTSM PPE Meeting Notes
 
+## August 6, 2026
+
+Agenda: Thomas Kavoo (Auburn Univ.) and Brett Raczka (NCAR) provide updates and discussion on CLM contributions to [CalLMIP](https://callmip-org.github.io/)
+
+Announcements:
+- AGU Fall Meeting [session on PPEs (GC099)](https://agu.confex.com/agu/agu26/prelim.cgi/Session/280779)
+- Schmidt Sciences has two open calls:
+  - [VICC](https://airtable.com/appT3ucfUTeIvOdbR/pagvqfh4ZwkzCKsMT/form) (EOI due Aug 28)
+  - [VESRI](https://airtable.com/appDCapaPF9M0iLQO/pagRxgvY9pCkOeaxx/form) (EOI due Sept 11)
+- 
+
+Notes:
+
 ## May 7, 2026
 
 Agenda: Brian Medeiros (NCAR) presents on "Initialized PPEs with CAM: workflow and preliminary results"
