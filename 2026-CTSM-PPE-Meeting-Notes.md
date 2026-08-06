@@ -9,10 +9,36 @@ Announcements:
 - Schmidt Sciences has two open calls:
   - [VICC](https://airtable.com/appT3ucfUTeIvOdbR/pagvqfh4ZwkzCKsMT/form) (EOI due Aug 28)
   - [VESRI](https://airtable.com/appDCapaPF9M0iLQO/pagRxgvY9pCkOeaxx/form) (EOI due Sept 11)
-- 
 
 Notes:
 Links: [[calLMIP website](https://callmip-org.github.io/)] ; [[calLMIP protocol](https://github.com/callmip-org/Phase1/blob/main/Protocol/CalLMIP_Phase1_Protocol_v2.pdf)]
+
+Thomas:
+- SUFI framework from hydrology
+- Using KGE by season for NEE and ET
+- Weighting for seasons
+- Ranking across sites
+- Updating parameter bounds
+- Seeing varying seasonal performance improvements
+- Parameters allowed to go outside original bounds
+- Interpretation of P- vs. R-factors
+- Output formatting considerations for CalLMIP
+- Question: calibrating to extreme conditions?
+  - can somewhat be helped by metric choice 
+  - related papers: https://doi.org/10.5194/hess-23-2601-2019, https://doi.org/10.5194/bg-23-263-2026
+
+Brett:
+- Assuming one PFT at site
+- Pre-calibration process specific to this site
+- Parameter estimation is known as “parameter augmentation” in ensemble DA
+- Met forcing from site but spread from CAM DART ensemble
+- Even just state estimation helps biases
+- Use non-gaussian filters?
+- DART rejects noisy obs which is hard with limited FLUXNET
+
+Comments:
+- No tropical sites in CalLMIP - look at needleleaf evergreen site for carbon behaviors
+- No soil moisture here but would have been helpful to constrain that state first too
 
 ## May 7, 2026
 
