@@ -12,6 +12,7 @@ Announcements:
 - 
 
 Notes:
+Links: [[calLMIP website](https://callmip-org.github.io/)] ; [[calLMIP protocol](https://github.com/callmip-org/Phase1/blob/main/Protocol/CalLMIP_Phase1_Protocol_v2.pdf)]
 
 ## May 7, 2026
 
